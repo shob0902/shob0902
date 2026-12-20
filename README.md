@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0505,50:8B0000,100:E53935&height=190&section=header&text=Shobhit%20Shourya&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Backend&descAlignY=58&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0E0E,50:C0392B,100:E8A33D&height=190&section=header&text=Shobhit%20Shourya&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Backend&descAlignY=58&descSize=17" width="100%" />
 </p>
 
 <p align="center">
@@ -131,5 +131,5 @@ RAG-powered technical interview platform that screens candidates against role re
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E53935,50:8B0000,100:2b0505&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8A33D,50:C0392B,100:7A0E0E&height=100&section=footer" width="100%" />
 </p>
