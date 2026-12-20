@@ -1,208 +1,135 @@
-# Shobhit Shourya
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:5EB4FF&height=190&section=header&text=Shobhit%20Shourya&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Backend&descAlignY=58&descSize=17" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Agentic%20AI%20Engineer;Building%20AI-Powered%20Products;Exploring%20LangChain%20%7C%20LangGraph%20%7C%20MCP;Turning%20Ideas%20Into%20Working%20Systems&center=true&width=750&height=55&color=5EB4FF&font=Fira%20Code&size=18&pause=1000&duration=3500" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Building%20autonomous%20multi-agent%20systems;RAG%20pipelines%20%26%20document%20intelligence;MCP%20servers%20that%20connect%20AI%20to%20real%20tools;Turning%20ideas%20into%20working%20systems&center=true&width=650&height=40&color=5EB4FF&font=Fira%20Code&size=18&pause=1000&duration=3000" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shobhit-shourya-35b3a8248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/shob0902"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/shob0902"><img src="https://img.shields.io/badge/GitHub-shob0902-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=shob0902&style=for-the-badge&color=5EB4FF&label=Profile+Views" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### About
 
-I'm a Computer Science graduate from **VIT Vellore**, currently working as an **FDE (Forward Deployed Engineer) at Insight Global, Hyderabad**.
+**Forward Deployed Engineer @ Insight Global** · CS grad from **VIT Vellore** · I build AI systems that actually ship — agents that plan, code and review, RAG tutors, and document pipelines that turn scans into structured data.
 
-I enjoy building intelligent applications that combine AI, backend engineering, automation, and agent orchestration to solve real-world problems.
-
-My primary interests revolve around:
-
-- 🤖 **Agentic AI:** Building autonomous agents and multi-agent workflows using LangChain and LangGraph.
-- 🧠 **Generative AI:** Developing RAG pipelines, document intelligence systems, and LLM-powered applications.
-- 🔌 **Model Context Protocol (MCP):** Exploring ways to connect AI agents with external platforms, tools, and services.
-- ⚙️ **Backend Engineering:** Building scalable APIs, asynchronous workflows, and reliable application architectures.
-- 🚀 **Product Engineering:** Turning ideas into functional, practical, and production-oriented applications.
-
-I believe in learning by building, experimenting with new technologies, and understanding how systems work beyond just writing code.
+```python
+shobhit = {
+    "role":        "Forward Deployed Engineer @ Insight Global",
+    "focus":       ["Agentic AI", "RAG", "MCP", "Backend Systems"],
+    "daily_stack": ["Python", "LangGraph", "FastAPI", "Django", "Docker"],
+    "exploring":   ["Reusable MCP servers", "Advanced LangGraph state", "Production RAG"],
+    "philosophy":  "Learn by building. Break it. Build it better.",
+}
+```
 
 ---
 
-## 💼 Professional Experience
+### Featured Projects
 
-### 🚀 Forward Deployed Engineer | Insight Global
-**Hyderabad, India**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Working at the intersection of software engineering, AI, and practical business problem-solving.
-- Focused on building and implementing technology-driven solutions.
-- Interested in agentic workflows, automation, and integrating AI into real-world applications.
+#### [Agent Swarm](https://github.com/shob0902/Agent_Swarm)
+Multi-agent system that automates the dev lifecycle — **Planner → Coder → Tester → Reviewer** — and opens GitHub PRs from sandboxed Docker runs.
 
-### 🔬 Machine Learning / Data Science Intern | Syngene International Limited
-**Bangalore, India**
+`LangGraph` `Django` `Celery` `Redis` `Docker` `React`
 
-- Developed computer vision solutions for object classification and detection.
-- Experimented with CNN architectures, MobileNet, ResNet, and SVM-based classification.
-- Built a document extraction pipeline using OCR, LangChain, and LangGraph.
-- Worked on extracting structured information from scanned documents such as invoices and certificates.
-- Explored practical ML workflows, model evaluation, and deployment-oriented solutions.
+</td>
+<td width="50%" valign="top">
 
----
+#### [StudyFlow](https://github.com/shob0902/StudyFlow)
+Personalized learning platform: a RAG tutor over your own documents, mastery tracking, coding practice and spaced repetition.
 
-## 🛠️ Tech Stack
+`LangChain` `LangGraph` `Groq` `Streamlit`
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,sql" />
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### AI / Generative AI / Agentic AI
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
+#### [AudioNotes](https://github.com/shob0902/AudioNotes)
+Turns long recordings into structured notes — transcription, chunked processing, and LLM-extracted decisions & action items.
 
-- LangChain
-- LangGraph
-- MCP (Model Context Protocol)
-- RAG (Retrieval-Augmented Generation)
-- Multi-Agent Systems
-- Agent Orchestration
-- LLM Integration
-- Prompt Engineering
-- Vector Databases: FAISS, ChromaDB
-- Scikit-learn, OpenCV, Pandas, NumPy
+`FastAPI` `React` `Speech-to-Text` `LLMs`
 
-### Backend & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,docker,redis,mysql,mongodb,postgres,git,github,linux" />
-</p>
+</td>
+<td width="50%" valign="top">
 
-- Python Backend Development
-- REST API Development
-- Django & Django REST Framework
-- FastAPI & Flask
-- Celery & Redis
-- Docker & Containerization
-- SQL & Database Design
-- Asynchronous Processing
+#### [AI Screening System](https://github.com/shob0902/AI-Screening-System)
+RAG-powered technical interview platform that screens candidates against role requirements.
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,javascript,typescript" />
-</p>
+`RAG` `LangChain` `Vector DB` `Python`
 
-- React.js
-- Streamlit
-- Responsive Web Applications
-- API Integration
-
----
-
-## 🚀 Featured Projects
-
-A few things I've been building and experimenting with.
-
-### 📚 [StudyFlow](https://github.com/shob0902/StudyFlow)
-
-**AI-Powered Personalized Learning Platform**
-
-An intelligent study assistant designed to make learning more structured and personalized.
-
-- Built using LangChain, LangGraph, Groq, and Streamlit.
-- Personal document-based RAG tutor.
-- Adaptive learning and mastery tracking.
-- AI-powered coding practice.
-- Study planning, progress reports, and spaced repetition.
-- Persistent chat history and user authentication.
-
-### 🤖 [Agent Swarm](https://github.com/shob0902/Agent_Swarm)
-
-**Multi-Agent AI Software Development System**
-
-An agent-based system designed to automate parts of the software development lifecycle.
-
-- Planner, Coder, Tester, and Reviewer agents.
-- Agent orchestration and task delegation.
-- Automated code generation and testing.
-- GitHub pull request workflow.
-- Isolated Docker-based execution environment.
-- Decision tracking and execution logs.
-
-### 🎙️ [AudioNotes](https://github.com/shob0902/AudioNotes)
-
-**AI-Powered Audio Transcription & Summarization**
-
-Convert long audio recordings into structured, actionable notes.
-
-- Audio transcription using speech-to-text.
-- Chunk-based processing for longer recordings.
-- LLM-powered summarization.
-- Extraction of key points, decisions, and action items.
-- Saved recordings and accessible summaries.
-
-### 📄 [Data Extraction Pipeline](https://github.com/shob0902/data-extraction-pipeline)
-
-**Agentic Document Intelligence**
-
-A document-processing workflow designed to extract structured information from scanned business documents.
-
-- OCR-based text extraction.
-- Document classification and information extraction.
-- LangChain and LangGraph orchestration.
-- Processing of document images alongside extracted text.
-
----
-
-## 🧩 Currently Exploring
-
-- Building reusable MCP servers and integrations.
-- Creating AI agents that interact with external applications.
-- Advanced LangGraph orchestration and state management.
-- Production-ready RAG architectures.
-- Secure and scalable AI backend systems.
-- Building developer-focused AI automation tools.
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology — Computer Science and Engineering**
-
-Vellore Institute of Technology (VIT), Vellore
-
-2022 – 2026
-
----
-
-## 📊 GitHub Activity
+</td>
+</tr>
+</table>
 
 <p align="center">
+  <b>Also:</b> <a href="https://github.com/shob0902/data-extraction-pipeline">Data Extraction Pipeline</a> — OCR + LangGraph document intelligence for invoices & certificates
+</p>
+
+---
+
+### Experience
+
+| Role | Company | What I did |
+|------|---------|------------|
+| **Forward Deployed Engineer** | Insight Global · Hyderabad | Building AI-driven solutions, agentic workflows and automation for real business problems |
+| **ML / Data Science Intern** | Syngene International · Bangalore | Computer vision (CNN, MobileNet, ResNet, SVM); OCR + LangGraph pipeline extracting structured data from scanned invoices & certificates |
+| **Software Programmer Intern** | Parintek Innovations | Software development |
+
+**Open source:** contributing to agent & MCP tooling — e.g. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,react,fastapi,django,flask,redis,postgres,mongodb,mysql,docker,linux,git,pytorch,tensorflow&perline=17" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-5EB4FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-a78bfa?style=flat-square" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+</p>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shob0902&theme=tokyonight&hide_border=true&background=0d1117&ring=5EB4FF&fire=a78bfa&currStreakLabel=5EB4FF" height="165" />
+</p>
+
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shob0902&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=5EB4FF&line=a78bfa&point=4ade80&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/5EB4FF/shob0902" width="100%" />
-</p>
+</p> -->
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in discussing AI engineering, agentic systems, backend development, interesting projects, and opportunities to collaborate.
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/shobhit-shourya-35b3a8248/">
-    <img src="https://img.shields.io/badge/LinkedIn-Shobhit%20Shourya-0077B5?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/shob0902">
-    <img src="https://img.shields.io/badge/GitHub-shob0902-181717?style=for-the-badge&logo=github" />
-  </a>
+  <b>Open to conversations on AI engineering, agentic systems, and interesting collaborations.</b><br/>
+  <i>Building, breaking, learning, and building again.</i>
 </p>
 
 <p align="center">
-  <i>Building, breaking, learning, and building again. 🚀</i>
-</p>
-
-<p align="center">
-  ⭐ If you find something interesting here, consider giving the repository a star!
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5EB4FF,50:1f3b73,100:0d1117&height=100&section=footer" width="100%" />
 </p>
